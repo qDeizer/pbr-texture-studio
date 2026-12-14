@@ -6,28 +6,36 @@
 
 > Bu depo ürünün **ön gösterimidir**. Kaynak kodu kapalıdır; burada yalnızca ürünün ne yaptığı ve nasıl göründüğü yer alır.
 
-![PBR Texture Studio, 3D önizleme](media/01-studio.jpg)
+![PBR Texture Studio, lavlı volkanik kaya malzemesi 3D önizlemede](media/01-studio.jpg)
 
 ## Ne yapar?
 
 - **İstemden ya da referanstan malzeme.** Tek bir cümle (ör. *"sıcak derzli, sırlı kobalt çini"*) ya da bir fotoğraf yeterli. Stüdyo, oyun motorlarının beklediği tam harita setini 2048 × 2048 çözünürlükte üretir.
 - **Birbiriyle tutarlı haritalar.** Renk (albedo), yükseklik, normal (OpenGL ve DirectX), pürüzlülük, metaliklik, ortam kapatma (AO), ışıma ve ORM paketi. Haritalar birbirini bağlam alan bir hatla üretilir, bu yüzden kanallar aynı yüzeyi anlatır.
-- **Dikişsiz döşeme.** Dört yönde kesintisiz tekrar, yalnız yatay (trim sheet), yalnız dikey ya da tekrarsız mod. Ham çıktının dikiş skoru ölçülür ve otomatik onarılır (örnekte 49 → 100).
+- **Dikişsiz döşeme.** Dört yönde kesintisiz tekrar, yalnız yatay (trim sheet), yalnız dikey ya da tekrarsız mod. Ham çıktının dikiş skoru ölçülür, gerekirse otomatik onarılır.
 - **Önizle, seç, düzenle.** Birden fazla aday üretilir; beğenilen aday yeni bir istemle yeniden düzenlenebilir.
 - **Gerçek derinlikli 3D önizleme.** Küre, küp, düzlem, silindir ve torus düğümü üzerinde kabartmanın silüeti de kırdığı gerçek zamanlı önizleme, ışık ve kamera kontrolü.
 - **Tek tıkla dışa aktarma.** Harita PNG'leri, ZIP paketi ve GLB model.
 - Malzeme kütüphanesi, favoriler, Türkçe / İngilizce arayüz.
 
+## Favori materyaller
+
+Stüdyoda üretilmiş, kütüphanede favoriye alınmış malzemeler; hepsi aynı 3D önizlemede küre üzerinde.
+
+![Favori materyaller](media/02-favoriler.jpg)
+
 ## Ekranlar
 
 | | |
 |---|---|
-| ![Üretilen harita seti](media/02-maps.jpg) | ![Dikiş analizi ve onarımı](media/03-seam.jpg) |
-| **Haritalar.** Tek istemden üretilen 2K harita seti, her harita ayrı indirilebilir. | **Dikiş.** Ham üretim ile onarılmış sonucun 3×3 döşeme karşılaştırması ve dikiş skoru. |
-| ![Küp üzerinde kitap rafı malzemesi](media/04-books.jpg) | ![Silindir üzerinde ağaç kabuğu malzemesi](media/06-bark.jpg) |
-| **Küp önizleme.** Antika deri ciltli kitap rafı. | **Silindir önizleme.** Likenli meşe kabuğu. |
+| ![Küp üzerinde kargo kartonu](media/03-karton-kup.jpg) | ![Silindir üzerinde oymalı kireçtaşı korniş](media/04-kiretasi-silindir.jpg) |
+| **Kargo kartonu, küp.** Aşınmış yüzeyin altından oluklu iç katman ve bant izleri çıkıyor. | **Oymalı kireçtaşı korniş, silindir.** Yatay döşenen trim sheet bir sütunu saran mimari bezeme olarak. |
+| ![Düzlem üzerinde elektrik röle panosu](media/05-elektrik-panosu.jpg) | ![Elektrik panosunun harita seti](media/06-haritalar.jpg) |
+| **Elektrik röle panosu, düzlem.** Kablo demetleri, seramik izolatörler ve bakır baralar. | **Haritalar.** Aynı malzemenin 2K harita seti; her harita ayrı indirilebilir. |
 
-![Saat mekanizması malzemesi](media/05-clock.jpg)
+![Lavlı volkanik kaya, 3×3 döşeme](media/07-dikis.jpg)
+
+**Dikiş.** Lavlı volkanik kayanın ham ve sonuç halinin 3×3 döşeme karşılaştırması; dikişsizlik skoru 100.
 
 ## Durum
 
